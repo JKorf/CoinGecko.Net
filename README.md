@@ -149,6 +149,9 @@ Make a one time donation in a crypto currency of your choice. If you prefer to d
 Alternatively, sponsor me on Github using [Github Sponsors](https://github.com/sponsors/JKorf). 
 
 ## Release notes
+* Version 7.3.0 - 17 Dec 2026
+    * Updated CryptoExchange.Net to v13.9.0
+
 * Version 7.2.0 - 08 Dec 2026
     * Updated CryptoExchange.Net to v13.6.0
 
